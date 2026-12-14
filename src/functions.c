@@ -1,7 +1,7 @@
 /* Name: IRUNGU ROBIN GITAU
  * Reg:  ENB/211/0139/25
- * File: src/functions.c
- */
+  
+*/
 
 #include <stdio.h>
 
