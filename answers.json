@@ -1,7 +1,40 @@
 {
-  "q1": "30",
-  "q2": "4",
-  "q3": "Adequate",
-  "q4": "765",
-  "q5": "70"
+  "name": "IRUNGU ROBIN GITAU",
+  "reg_no": "ENB/211/0139/25",
+  "github": "@Hershi-23",
+  "fork_url": "https://github.com/Hershi-23/kioto-ics2175-lab03",
+  "pull_request_url": "https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/50",
+  "report_file": "ICS2175_Lab03_Report_Irungu_Robin_Gitau.docx",
+  "constants": {
+    "PLOT_HA": 4.6,
+    "BAG_KG": 25,
+    "SEED_PRICE": 67,
+    "FERT_PRICE": 1400,
+    "LABOUR_RATE": 31.0,
+    "PACK_KG": 17,
+    "T_DRY": 25,
+    "T_LOW": 38,
+    "T_ADEQ": 58,
+    "TEMP_MIN": 29,
+    "MENU_LETTERS": {
+      "C_to_F": "Z",
+      "mm_to_in": "D",
+      "ha_to_acres": "R"
+    },
+    "SENTINEL": -9,
+    "CAP_MM": 120,
+    "WET_MM": 5,
+    "GRID_K": 5,
+    "TICKET_START": 910,
+    "TICKET_STEP": 8,
+    "FEE_BASE": 1800,
+    "FEE_HA": 200
+  },
+  "tracing_answers": {
+    "q1": "30",
+    "q2": "4",
+    "q3": "Low",
+    "q4": "765",
+    "q5": "70"
+  }
 }
