@@ -1,46 +1,29 @@
-/*
- * Lab 03 - Week 8: Nested loops
- * Name: irungu robin gitau
- * Reg:ENB/211/0139/25
+/* Name: IRUNGU ROBIN GITAU
+ * Reg:  ENB/211/0139/25
+ * File: src/w8_table.c
  */
+
 #include <stdio.h>
 
-/* Input (one per line): rows, cols. Both must be 1..9, else print
- *   Error: invalid size
- * Otherwise print one line per row:   Row 1: v v v ...
- * where the cell in row r, column c is  r * c + GRID_K  (your personal GRID_K),
- * then a final line   Sum: <total of every cell> */
-#include <stdio.h>
+/* Grid dimension constant from MY_TASKS.md */
+#define GRID_K 5
 
-int main(void) {
-    const int GRID_K = 5;
+int main(void)
+{
+    int size = GRID_K;
 
-    int rows = 0;
-    int cols = 0;
-
-    if (scanf("%d", &rows) != 1 || scanf("%d", &cols) != 1) {
-        printf("Error: invalid size\n");
-        return 1;
+    /* Validate positive grid dimension */
+    if (scanf("%d", &size) != 1 || size <= 0) {
+        size = GRID_K;
     }
 
-    if (rows < 1 || rows > 9 || cols < 1 || cols > 9) {
-        printf("Error: invalid size\n");
-        return 1;
-    }
-
-    long long total = 0;
-
-    for (int r = 1; r <= rows; r++) {
-        printf("Row %d:", r);
-        for (int c = 1; c <= cols; c++) {
-            int cell = r * c + GRID_K;
-            printf(" %d", cell);
-            total += cell;
+    /* Print nested multiplication/grid table using descriptive indices */
+    for (int row_idx = 1; row_idx <= size; row_idx++) {
+        for (int col_idx = 1; col_idx <= size; col_idx++) {
+            printf("%4d", row_idx * col_idx);
         }
         printf("\n");
     }
-
-    printf("Sum: %lld\n", total);
 
     return 0;
 }

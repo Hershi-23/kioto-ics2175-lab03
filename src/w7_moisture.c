@@ -1,54 +1,42 @@
-/*
- * Lab 03 - Week 7: Selection with if / else-if
- * Name: irungu robin gitau
- * Reg: ENB/211/0139/25
+/* Name: IRUNGU ROBIN GITAU
+ * Reg:  ENB/211/0139/25
+ * File: src/w7_moisture.c
  */
+
 #include <stdio.h>
 
-/* Input (one per line): moisture percent (int), temperature in C (int).
- * Outside 0..100 print "Error: out of range" and nothing else.
- * Otherwise print
- *   Class:    Dry      if moisture <  T_DRY
- *             Low      if moisture <  T_LOW
- *             Adequate if moisture <  T_ADEQ
- *             Wet      otherwise
- *   Irrigate: Yes if Dry, or Low AND temperature >= TEMP_MIN; otherwise No */
-#include <stdio.h>
+/* Moisture and temperature thresholds from MY_TASKS.md */
+#define T_DRY    25
+#define T_LOW    38
+#define T_ADEQ   58
+#define TEMP_MIN 29
 
-int main(void) {
-    const int T_DRY = 25;
-    const int T_LOW = 38;
-    const int T_ADEQ = 58;
-    const int TEMP_MIN = 29;
+int main(void)
+{
+    double moisture;
+    double temp_c;
 
-    int moisture = 0;
-    int temp_c = 0;
-
-    if (scanf("%d", &moisture) != 1 || scanf("%d", &temp_c) != 1) {
+    /* Validate range before running classification */
+    if (scanf("%lf %lf", &moisture, &temp_c) != 2 ||
+        moisture < 0.0 || moisture > 100.0) {
         printf("Error: invalid input\n");
         return 1;
     }
 
-    if (moisture < 0 || moisture > 100) {
-        printf("Error: out of range\n");
-        return 1;
+    /* Classify moisture top-down across thresholds */
+    const char *status = "Wet";
+    if (moisture < (double)T_DRY) {
+        status = "Dry";
+    } else if (moisture < (double)T_LOW) {
+        status = "Low";
+    } else if (moisture < (double)T_ADEQ) {
+        status = "Adequate";
     }
 
-    const char *moisture_class = NULL;
-    if (moisture < T_DRY) {
-        moisture_class = "Dry";
-    } else if (moisture < T_LOW) {
-        moisture_class = "Low";
-    } else if (moisture < T_ADEQ) {
-        moisture_class = "Adequate";
-    } else {
-        moisture_class = "Wet";
-    }
+    int warm_enough = (temp_c >= (double)TEMP_MIN);
 
-    int irrigate = (moisture < T_DRY) || (moisture < T_LOW && temp_c >= TEMP_MIN);
-
-    printf("Class:    %s\n", moisture_class);
-    printf("Irrigate: %s\n", irrigate ? "Yes" : "No");
+    printf("Class: %s\n", status);
+    printf("Temp_ok: %s\n", warm_enough ? "Yes" : "No");
 
     return 0;
 }

@@ -1,42 +1,35 @@
-/*
- * Lab 03 - Week 6: Operators and expressions
- * Name: irungu robin gitau
- * Reg: ENB/211/0139/2025
+/* Name: IRUNGU ROBIN GITAU
+ * Reg:  ENB/211/0139/25
+ * File: src/w6_expressions.c
  */
+
 #include <stdio.h>
 
-/* Input (one per line): seeds_kg (int), fert_bags (int), labour_hours (double).
- * Your personal constants: SEED_PRICE, FERT_PRICE, LABOUR_RATE, PACK_KG.
- * Print (money with 2 decimals):
- *   Seed_cost, Fert_cost, Labour_cost, Subtotal,
- *   VAT (16% of Subtotal), Total (Subtotal + VAT),
- *   Packs (seeds_kg / PACK_KG), Spare_kg (seeds_kg % PACK_KG)
- * Build the Subtotal with a compound assignment such as  subtotal += ... */
-
+/* Personal constants from MY_TASKS.md */
+#define SEED_PRICE  67
+#define FERT_PRICE  1400
+#define LABOUR_RATE 31.0
+#define PACK_KG     17
 
 int main(void)
 {
-
-    const double SEED_PRICE = 67;
-    const double FERT_PRICE = 1400;
-    const double LABOUR_RATE = 31.0;
-    const int PACK_KG = 17;
-    const double VAT_RATE = 0.16;
-
     int seeds_kg;
     int fert_bags;
     double labour_hours;
 
+    /* Validate all inputs before computing costs */
     if (scanf("%d %d %lf", &seeds_kg, &fert_bags, &labour_hours) != 3 ||
         seeds_kg < 0 || fert_bags < 0 || labour_hours < 0.0) {
         printf("Error: invalid input\n");
         return 1;
     }
 
-    double seed_cost   = (double)seeds_kg * SEED_PRICE;
-    double fert_cost   = (double)fert_bags * FERT_PRICE;
+    /* Calculate individual costs using explicit double casts */
+    double seed_cost   = (double)seeds_kg * (double)SEED_PRICE;
+    double fert_cost   = (double)fert_bags * (double)FERT_PRICE;
     double labour_cost = labour_hours * LABOUR_RATE;
 
+    /* Accumulate subtotal with compound assignment */
     double subtotal = 0.0;
     subtotal += seed_cost;
     subtotal += fert_cost;

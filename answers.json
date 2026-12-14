@@ -1,15 +1,7 @@
 {
-  "name": "IRUNGU ROBIN GITAU",
-  "reg_no": "ENB/211/0139/25",
-  "github": "@Hershi-23",
-
-  
-  "tracing_answers":
-   {
-    "q1": "30",
-    "q2": "4",
-    "q3": "ADEQUATE",
-    "q4": "765",
-    "q5": "70"
-  }
+  "q1": "30",
+  "q2": "4",
+  "q3": "Adequate",
+  "q4": "765",
+  "q5": "70"
 }
