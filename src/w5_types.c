@@ -1,7 +1,7 @@
 /*
  * Lab 03 - Week 5: Data types, casting and validation
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Name: irungu robin gitau
+ * Reg:ENB/211/0139/25
  */
 #include <stdio.h>
 

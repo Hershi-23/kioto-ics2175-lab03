@@ -1,7 +1,7 @@
 /*
- * Lab 03 - Week 8: Sentinel-controlled loop
- * Name: <YOUR FULL NAME>
- * Reg: <YOUR REGISTRATION NUMBER>
+ * Lab 03 - Week 8:YOUR FUL Sentinel-controlled loop
+ * Name:irungu robin gitau
+ * Reg: ENB/211/0139/25
  */
 #include <stdio.h>
 
