@@ -2,7 +2,7 @@
 
 **irungu robin gitau/ ENB/211/0139/25 / Hershi-23:**
 **Fork URL:**https://github.com/Hershi-23/kioto-ics2175-lab03
-**Pull request URL:**
+**Pull request URL:**https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/67
 
 1. Objective
 The objective of Lab 03 was to practice writing, debugging, tracing, and organizing standard C programs across Weeks 5–9 using personal constants derived from GitHub username (@Hershi-23). Core focus areas included type conversions and arithmetic expressions (w5_conversion, w5_types, w6_expressions), branching and character input (w7_menu, w7_moisture), loops and sentinel/grid processing (w8_rainfall, w8_table), modular multi-file functions with header guards, recursion, and static state (include/functions.h, src/functions.c), and manual code tracing.
